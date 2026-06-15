@@ -28,9 +28,18 @@ name = input("What's your name? ").strip().title()
 
 print(f"Hello, {name}") '''
 
-name = input("What's your name? ").strip().title()
+'''name = input("What's your name? ").strip().title()
 # Remove whitespace from strings & Capitalize user's name
 
 # Split the name into parts
 first, last = name.split()
-print(f"Hello, {first}")
+print(f"Hello, {first}")'''
+
+
+# Creating a Funtion
+
+def hello(to):
+    print("hello, to ", to)
+
+name = input("What's your name? ")
+hello(name)
